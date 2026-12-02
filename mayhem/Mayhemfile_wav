@@ -1,0 +1,9 @@
+project: savantenvs/cocos-engine
+target: wav
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wav/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/wav_fuzz
+    libfuzzer: true
+    timeout: 5

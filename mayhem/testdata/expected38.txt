@@ -1,0 +1,19 @@
+pages 1
+region body 32 16 32 32 u=0.5000 v=0.2500 u2=1.0000 v2=0.7500
+region head 0 16 30 28 u=0.0000 v=0.2500 u2=0.4375 v2=0.7188
+region missing none
+version 3.8.99 bones 3 slots 2 skins 1 events 1 animations 2
+animation nod duration 1.000 timelines 3
+animation walk duration 2.000 timelines 1
+t0 bone root world 0.000 0.000 rot 0.000
+t0 bone body world 5.000 10.000 rot 90.000
+t0 bone head world 5.000 30.000 rot 45.000
+t1 bone root world 0.000 0.000 rot 0.000
+t1 bone body world 5.000 10.000 rot 86.250
+t1 bone head world 5.474 32.517 rot 56.250
+t2 bone root world 0.000 0.000 rot 0.000
+t2 bone body world 5.000 10.000 rot 82.500
+t2 bone head world 6.280 35.047 rot 67.500
+t3 bone root world 0.000 0.000 rot 0.000
+t3 bone body world 5.000 10.000 rot 78.750
+t3 bone head world 7.423 37.557 rot 78.750

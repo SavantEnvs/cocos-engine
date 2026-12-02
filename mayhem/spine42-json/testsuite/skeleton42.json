@@ -1,0 +1,7 @@
+{"skeleton":{"hash":"t","spine":"4.2.00","width":32,"height":32},
+"bones":[{"name":"root"},{"name":"body","parent":"root","length":20,"x":5,"y":10,"rotation":90},{"name":"head","parent":"body","length":8,"x":20,"rotation":-45,"scaleX":2}],
+"slots":[{"name":"body","bone":"body","attachment":"body"},{"name":"head","bone":"head","attachment":"head"}],
+"skins":[{"name":"default","attachments":{"body":{"body":{"x":1,"y":2,"width":32,"height":32}},"head":{"head":{"width":32,"height":32}}}}],
+"events":{"step":{"int":3}},
+"animations":{"nod":{"bones":{"head":{"rotate":[{"time":0,"value":0},{"time":1,"value":60}],"translate":[{"time":0,"x":0},{"time":1,"x":10,"y":4}]}},"events":[{"time":0.5,"name":"step"}]},
+"walk":{"bones":{"body":{"rotate":[{"time":0,"value":0},{"time":2,"value":-30}]}}}}}

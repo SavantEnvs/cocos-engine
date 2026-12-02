@@ -1,0 +1,9 @@
+project: savantenvs/cocos-engine
+target: spine42-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/spine42-json/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/spine42_json_fuzz
+    libfuzzer: true
+    timeout: 5

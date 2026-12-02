@@ -1,0 +1,9 @@
+project: savantenvs/cocos-engine
+target: spine42-atlas
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/spine42-atlas/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/spine42_atlas_fuzz
+    libfuzzer: true
+    timeout: 5

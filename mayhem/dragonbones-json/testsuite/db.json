@@ -1,0 +1,8 @@
+{"frameRate":24,"name":"hero","version":"5.5","compatibleVersion":"5.5","armature":[{"type":"Armature","frameRate":24,"name":"hero","aabb":{"x":-50,"y":-100,"width":100,"height":100},
+"bone":[{"name":"root"},{"length":40,"name":"body","parent":"root","transform":{"x":2,"y":-30,"skX":-90,"skY":-90}},{"length":20,"name":"head","parent":"body","transform":{"x":40,"skX":10,"skY":10}}],
+"slot":[{"name":"body","parent":"body"},{"name":"head","parent":"head","color":{"aM":80}}],
+"skin":[{"slot":[{"name":"body","display":[{"name":"body","transform":{"x":10}}]},{"name":"head","display":[{"type":"mesh","name":"headmesh","width":10,"height":10,"vertices":[0,0,10,0,10,10,0,10],"uvs":[0,0,1,0,1,1,0,1],"triangles":[0,1,2,0,2,3],"edges":[0,1,1,2,2,3,3,0],"userEdges":[]}]}]}],
+"ik":[{"name":"ik1","bone":"head","target":"root","bendPositive":true}],
+"animation":[{"duration":10,"playTimes":0,"name":"idle","bone":[{"name":"body","translateFrame":[{"duration":5,"tweenEasing":0,"x":1},{"duration":5,"curve":[0.5,0,0.5,1],"y":3},{"duration":0}],"rotateFrame":[{"duration":10,"rotate":30},{"duration":0}]}],"slot":[{"name":"head","colorFrame":[{"duration":10,"value":{"aM":50}},{"duration":0}]}],"frame":[{"duration":3,"events":[{"name":"step"}]},{"duration":7}]}],
+"defaultActions":[{"gotoAndPlay":"idle"}]}],
+"textureAtlas":[{"width":64,"height":64,"name":"hero","imagePath":"hero_tex.png","SubTexture":[{"name":"body","x":0,"y":0,"width":32,"height":32},{"name":"head","x":32,"y":0,"width":16,"height":16,"frameX":-1,"frameY":-1,"frameWidth":18,"frameHeight":18}]}]}

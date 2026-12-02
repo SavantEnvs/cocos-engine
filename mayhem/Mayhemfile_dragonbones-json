@@ -1,0 +1,9 @@
+project: savantenvs/cocos-engine
+target: dragonbones-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dragonbones-json/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/dragonbones_json_fuzz
+    libfuzzer: true
+    timeout: 5

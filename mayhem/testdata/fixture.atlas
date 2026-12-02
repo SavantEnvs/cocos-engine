@@ -1,0 +1,20 @@
+
+page.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 32, 16
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 0, 16
+  size: 30, 28
+  orig: 32, 32
+  offset: 1, 2
+  index: -1
